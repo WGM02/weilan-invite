@@ -171,7 +171,7 @@
     if (!audio) { return; }
     audio.loop = true;
     audio.preload = 'auto';
-    try { audio.volume = typeof window.__MUSIC_VOLUME__ === 'number' ? window.__MUSIC_VOLUME__ : 0.3; } catch (e) {}
+    try { audio.volume = typeof window.__MUSIC_VOLUME__ === 'number' ? window.__MUSIC_VOLUME__ : 0.15; } catch (e) {}
     audio.addEventListener('playing', function () { setPlayingUI(true); });
     audio.addEventListener('pause', function () { setPlayingUI(false); });
     audio.addEventListener('ended', function () { setPlayingUI(false); });
